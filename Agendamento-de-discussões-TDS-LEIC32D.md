@@ -19,4 +19,4 @@
 * 10:00 - 11:00 - disponível; preencher com URL do repo e números de aluno dos elementos do grupo
 * 11:00 - 12:00 - disponível; preencher com URL do repo e números de aluno dos elementos do grupo
 * 14:00 - 15:00 - https://github.com/isel-leic-tds/32d-2526i-g14_amir (51669, 52534)
-* 15:00 - 16:00 - Pilar e Margarita; preencher com URL do repo e números de aluno dos elementos do grupo
+* 15:00 - 16:00 - https://github.com/isel-leic-tds/32d-2526i-g08_pm (51403 - Margarita e 51806 - Pilar)
