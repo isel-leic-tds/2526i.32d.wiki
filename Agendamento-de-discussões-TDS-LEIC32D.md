@@ -5,7 +5,7 @@
 
 * 10:00 - 11:00 - disponível; preencher com URL do repo e números de aluno dos elementos do grupo
 * 11:00 - 12:00 - https://github.com/isel-leic-tds/32d-2526i-g05-pavlidis (51544, 51585)
-* 14:00 - 15:00 - https://github.com/isel-leic-tds/32d-2526i-g18-2526-32d (52775, 52750)
+~~* 14:00 - 15:00 - https://github.com/isel-leic-tds/32d-2526i-g18-2526-32d (52775, 52750)~~
 * 15:00 - 16:00 - https://github.com/isel-leic-tds/32d-2526i-g13-2526-32d (52551, 53059)
 
 ## 06-02-2026 - sexta-feira 
